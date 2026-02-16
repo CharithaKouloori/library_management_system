@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Books - Library Management System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        html, body {
+            overflow: hidden;
+            height: 100%;
+        }
+
+        .header {
+            background: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            z-index: 10;
+        }
+
+        .logo img {
+            height: 40px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-icons a {
+            color: #1a73e8;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(26, 115, 232, 0.1);
+        }
+
+        .social-icons a:hover {
+            background: #1a73e8;
+            color: white;
+        }
+
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('emo3.webp');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .page-title {
+            font-size: 36px;
+            margin-bottom: 30px;
+        }
+
+        .books-container {
+            width: 100%;
+            max-width: 1000px;
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            color: #333;
+        }
+
+        .book-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .book-table th, .book-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .book-table th {
+            background-color: #f2f2f2;
+            font-weight: 600;
+        }
+
+        .book-table tr:hover {
+            background-color: #f9f9f9;
+        }
+
+        .status-available {
+            color: #28a745;
+            font-weight: 500;
+        }
+
+        .status-unavailable {
+            color: #dc3545;
+            font-weight: 500;
+        }
+
+        .action-btn {
+            display: inline-block;
+            padding: 8px 15px;
+            background: #1a73e8;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .action-btn.disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+
+        .back-btn {
+            position: absolute;
+            top: 80px;
+            left: 20px;
+            padding: 8px 15px;
+            background: #1a73e8;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            z-index: 20;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 15px;
+            background: #333;
+            color: white;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo">
+            <img src="logo.jpeg" alt="Library Logo">
+        </div>
+        <div class="social-icons">
+            <a href="https://www.instagram.com/students_aimscs?igsh=MW8yYm5zeWtxY3NjYg=="><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/company/cr-rao-aimscs/?originalSubdomain=in"><i class="fab fa-linkedin"></i></a>
+            <a href="https://crraoaimscs.res.in/"><i class="fas fa-globe"></i></a>
+        </div>
+    </div>
+
+    <a href="index.html" class="back-btn">
+        <i class="fas fa-arrow-left"></i> Back
+    </a>
+
+    <div class="hero">
+        <h1 class="page-title">Available Books</h1>
+        <div class="books-container">
+            <table class="book-table">
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Author</th>
+                        <th>Available Copies</th>
+                        <th>Status</th>
+                     <!--  <th>Action</th>--> 
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Sample data - this will be replaced by data from the servlet -->
+                   
+                    <tr>
+                        <td>Pride and Prejudice</td>
+                        <td>Jane Austen</td>
+                        <td>2</td>
+                        <td class="status-available">Available</td>
+                       
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>© 2025 Library Management System</p>
+    </div>
+</body>
+</html>
